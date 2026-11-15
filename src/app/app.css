@@ -1,0 +1,75 @@
+/* MENÚ PRINCIPAL */
+.cabecera {
+    width: 100%;
+    min-height: 85px;
+    background-color: #111;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 7%;
+    box-sizing: border-box;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* NOMBRE DE LA TIENDA */
+.cabecera h1 {
+    color: white;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+/* OPCIONES DEL MENÚ */
+.cabecera nav {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.cabecera nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+    position: relative;
+}
+
+/* EFECTO AL PASAR EL RATÓN */
+.cabecera nav a:hover {
+    color: #c5a572;
+}
+
+/* BOTÓN LOGIN */
+.cabecera nav a:last-child {
+    border: 1px solid #c5a572;
+    padding: 11px 23px;
+    border-radius: 3px;
+}
+
+.cabecera nav a:last-child:hover {
+    background-color: #c5a572;
+    color: #111;
+}
+
+/* DISEÑO PARA MÓVILES */
+@media (max-width: 750px) {
+    .cabecera {
+        flex-direction: column;
+        padding: 22px 15px;
+        gap: 22px;
+    }
+
+    .cabecera nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .cabecera nav a {
+        font-size: 12px;
+    }
+}

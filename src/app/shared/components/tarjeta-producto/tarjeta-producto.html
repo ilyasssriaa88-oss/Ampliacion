@@ -1,0 +1,14 @@
+<div class="producto">
+    <img [src]="producto.imagen" [alt]="producto.nombre">
+
+    <h3>{{ producto.nombre }}</h3>
+
+    <p>{{ producto.descripcion }}</p>
+
+    <span class="precio">{{ producto.precio }} €</span>
+
+    <app-boton-comprar
+        texto="COMPRAR"
+        (comprar)="avisarCompra()">
+    </app-boton-comprar>
+</div>

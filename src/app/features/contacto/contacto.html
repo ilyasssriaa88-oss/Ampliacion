@@ -1,0 +1,37 @@
+<section class="pagina-contacto">
+
+    <h2>CONTACTA CON NOSOTROS</h2>
+
+    <p>¿Tienes alguna duda? Escríbenos y te ayudaremos.</p>
+
+    <form (ngSubmit)="enviarMensaje()">
+
+        <label>Nombre:</label>
+        <input
+            type="text"
+            name="nombre"
+            [(ngModel)]="nombre"
+            placeholder="Escribe tu nombre"
+            required>
+
+        <label>Correo electrónico:</label>
+        <input
+            type="email"
+            name="correo"
+            [(ngModel)]="correo"
+            placeholder="Escribe tu correo"
+            required>
+
+        <label>Mensaje:</label>
+        <textarea
+            name="mensaje"
+            [(ngModel)]="mensaje"
+            placeholder="Escribe tu mensaje"
+            required>
+        </textarea>
+
+        <button type="submit">ENVIAR MENSAJE</button>
+
+    </form>
+
+</section>

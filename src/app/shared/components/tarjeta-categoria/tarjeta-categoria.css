@@ -1,0 +1,16 @@
+.categoria {
+    border: 1px solid #ddd;
+    text-align: center;
+    padding: 15px;
+}
+
+.categoria img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.categoria h3 {
+    margin-top: 15px;
+    font-size: 20px;
+}

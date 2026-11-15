@@ -1,0 +1,29 @@
+<section class="portada">
+
+    <div class="texto-portada">
+        <p>NUEVA COLECCIÓN 2026</p>
+
+        <h2>VISTE DIFERENTE.<br>VISTE URBAN.</h2>
+
+        <p>Descubre las últimas tendencias en moda urbana.</p>
+
+        <a routerLink="/productos">DESCUBRIR COLECCIÓN</a>
+    </div>
+
+</section>
+
+<section class="categorias">
+
+    <h2>EXPLORA NUESTRAS CATEGORÍAS</h2>
+
+    <div class="contenedor-productos">
+
+        <app-tarjeta-categoria
+            *ngFor="let categoria of categorias"
+            [nombre]="categoria.nombre"
+            [imagen]="categoria.imagen">
+        </app-tarjeta-categoria>
+
+    </div>
+
+</section>

@@ -1,0 +1,33 @@
+<section style="padding: 50px; text-align: center;">
+
+    <h1>LOGIN - URBAN STYLE</h1>
+
+    <p>Bienvenido a nuestra tienda</p>
+
+    <form (ngSubmit)="iniciarSesion()">
+
+        <p>Correo electrónico:</p>
+
+        <input
+            type="email"
+            name="correo"
+            [(ngModel)]="correo"
+            placeholder="Introduce tu correo"
+            required>
+
+        <p>Contraseña:</p>
+
+        <input
+            type="password"
+            name="contrasena"
+            [(ngModel)]="contrasena"
+            placeholder="Introduce tu contraseña"
+            required>
+
+        <br><br>
+
+        <button type="submit">ENTRAR</button>
+
+    </form>
+
+</section>

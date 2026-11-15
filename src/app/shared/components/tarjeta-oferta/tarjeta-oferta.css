@@ -1,0 +1,39 @@
+.oferta {
+    border: 1px solid #ddd;
+    padding: 20px;
+    text-align: center;
+}
+
+.oferta h3 {
+    color: red;
+    margin-bottom: 15px;
+}
+
+.oferta img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.oferta h4 {
+    margin: 15px;
+}
+
+.oferta p {
+    color: #666;
+}
+
+.oferta span {
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 15px;
+}
+
+button {
+    background-color: #111;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    cursor: pointer;
+}

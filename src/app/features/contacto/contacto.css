@@ -1,0 +1,48 @@
+.pagina-contacto {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.pagina-contacto h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.pagina-contacto p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 10px;
+}
+
+input,
+textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+button {
+    background-color: #111;
+    color: white;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #c5a572;
+}

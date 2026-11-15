@@ -1,0 +1,22 @@
+<section class="pagina-ofertas">
+
+    <h2>OFERTAS ESPECIALES</h2>
+
+    <p class="descripcion">
+        ¡Aprovecha nuestros descuentos y renueva tu estilo!
+    </p>
+
+    <div class="contenedor-ofertas">
+
+        <div class="contenedor-ofertas">
+
+    <app-tarjeta-oferta
+        *ngFor="let producto of productos"
+        [producto]="producto">
+    </app-tarjeta-oferta>
+
+</div>
+
+    </div>
+
+</section>

@@ -1,0 +1,22 @@
+<section class="pagina-productos">
+
+    <h2>NUESTROS PRODUCTOS</h2>
+
+    <p class="descripcion">
+        Descubre nuestra colección de moda urbana.
+    </p>
+
+    <div class="contenedor-productos">
+
+        <div class="contenedor-productos">
+
+    <app-tarjeta-producto
+        *ngFor="let producto of productos"
+        [producto]="producto">
+    </app-tarjeta-producto>
+
+</div>
+
+    </div>
+
+</section>
