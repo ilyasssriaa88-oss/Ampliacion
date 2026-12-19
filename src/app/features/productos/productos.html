@@ -6,17 +6,57 @@
         Descubre nuestra colección de moda urbana.
     </p>
 
-    <div class="contenedor-productos">
+    <!-- BUSCADOR Y FILTROS -->
+    <div class="filtros-productos">
 
-        <div class="contenedor-productos">
+        <input
+            type="text"
+            placeholder="Buscar productos..."
+            [(ngModel)]="busqueda"
+            (input)="filtrarProductos()">
 
-    <app-tarjeta-producto
-        *ngFor="let producto of productos"
-        [producto]="producto">
-    </app-tarjeta-producto>
+        <select
+            [(ngModel)]="categoriaSeleccionada"
+            (change)="filtrarProductos()">
 
-</div>
+            <option value="">Todas las categorías</option>
+
+            <option
+                *ngFor="let categoria of categorias"
+                [value]="categoria">
+                {{ categoria }}
+            </option>
+
+        </select>
+
+        <input
+            type="number"
+            placeholder="Precio máximo (€)"
+            min="0"
+            [(ngModel)]="precioMaximo"
+            (input)="filtrarProductos()">
+
+        <button
+            type="button"
+            (click)="limpiarFiltros()">
+            LIMPIAR FILTROS
+        </button>
 
     </div>
+
+    <!-- LISTADO DE PRODUCTOS -->
+    <div class="contenedor-productos">
+
+        <app-tarjeta-producto
+            *ngFor="let producto of productos"
+            [producto]="producto">
+        </app-tarjeta-producto>
+
+    </div>
+
+    <!-- MENSAJE SI NO HAY RESULTADOS -->
+    <p *ngIf="productos.length === 0" class="sin-resultados">
+        No se han encontrado productos.
+    </p>
 
 </section>

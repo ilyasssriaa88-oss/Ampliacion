@@ -1,0 +1,88 @@
+.pagina-ayuda {
+    max-width: 1150px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.cabecera-ayuda {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.cabecera-ayuda h2 {
+    font-size: 32px;
+    letter-spacing: 3px;
+    color: #111;
+}
+
+.cabecera-ayuda p {
+    color: #777;
+    font-size: 16px;
+}
+
+.contenedor-ayuda {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.tarjeta-ayuda {
+    background: #f7f6f3;
+    padding: 25px;
+    border-radius: 6px;
+    border-left: 4px solid #b69a70;
+    transition: transform 0.3s;
+}
+
+.tarjeta-ayuda:hover {
+    transform: translateY(-5px);
+}
+
+.tarjeta-ayuda h3 {
+    color: #111;
+    margin-bottom: 12px;
+}
+
+.tarjeta-ayuda p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.descargar-ayuda {
+    text-align: center;
+    margin-top: 45px;
+    padding: 35px;
+    background: #111;
+    color: white;
+    border-radius: 6px;
+}
+
+.descargar-ayuda p {
+    color: #ccc;
+}
+
+.descargar-ayuda button {
+    margin-top: 15px;
+    padding: 14px 25px;
+    background: #b69a70;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.descargar-ayuda button:hover {
+    background: white;
+}
+
+@media (max-width: 800px) {
+    .contenedor-ayuda {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .contenedor-ayuda {
+        grid-template-columns: 1fr;
+    }
+}

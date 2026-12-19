@@ -1,73 +1,110 @@
-.pagina-productos {
-    padding: 40px;
-    text-align: center;
+/* CONTENEDOR DE BÚSQUEDA Y FILTROS */
+.filtros-productos {
+    max-width: 1000px;
+    margin: 25px auto 35px;
+    padding: 15px 20px;
+    background-color: #f7f6f3;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: nowrap;
 }
 
-.pagina-productos h2 {
-    font-size: 32px;
-    margin-bottom: 15px;
-}
-
-.descripcion {
-    margin-bottom: 35px;
-    color: #666;
-}
-
-.contenedor-productos {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 25px;
-}
-
-.producto {
+/* CAMPOS */
+.filtros-productos input,
+.filtros-productos select {
+    height: 40px;
+    padding: 0 12px;
     border: 1px solid #ddd;
-    padding: 15px;
-    text-align: center;
+    border-radius: 4px;
+    background-color: white;
+    color: #333;
+    font-size: 13px;
+    outline: none;
+    box-sizing: border-box;
+    min-width: 0;
 }
 
-.producto img {
-    width: 100%;
-    height: 250px;
-    object-fit: cover;
+/* BUSCADOR */
+.filtros-productos input[type="text"] {
+    flex: 2;
+    width: 250px;
 }
 
-.producto h3 {
-    margin: 15px 0 10px;
+/* CATEGORÍA Y PRECIO */
+.filtros-productos select,
+.filtros-productos input[type="number"] {
+    flex: 1;
+    width: 170px;
 }
 
-.producto p {
-    color: #666;
-    margin-bottom: 10px;
+/* EFECTOS */
+.filtros-productos input:focus,
+.filtros-productos select:focus {
+    border-color: #b69a70;
+    box-shadow: 0 0 0 2px rgba(182, 154, 112, 0.12);
 }
 
-.precio {
-    display: block;
-    font-size: 20px;
-    font-weight: bold;
-    margin: 15px;
-}
-
-.oferta {
-    display: block;
-    color: red;
-    font-weight: bold;
-    margin-bottom: 10px;
-}
-
-.producto button {
+/* BOTÓN */
+.filtros-productos button {
+    height: 40px;
+    padding: 0 16px;
     background-color: #111;
     color: white;
     border: none;
-    padding: 12px 25px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
     cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.3s;
 }
 
-.producto button:hover {
-    background-color: #c5a572;
+.filtros-productos button:hover {
+    background-color: #b69a70;
+    color: #111;
 }
 
-@media (max-width: 800px) {
-    .contenedor-productos {
-        grid-template-columns: repeat(2, 1fr);
+/* SIN RESULTADOS */
+.sin-resultados {
+    text-align: center;
+    color: #777;
+    font-size: 15px;
+    margin: 30px 0;
+}
+
+/* TABLETS Y MÓVILES */
+@media (max-width: 850px) {
+    .filtros-productos {
+        margin: 20px 15px 30px;
+        flex-wrap: wrap;
+    }
+
+    .filtros-productos input[type="text"] {
+        flex-basis: 100%;
+        width: 100%;
+    }
+
+    .filtros-productos select,
+    .filtros-productos input[type="number"],
+    .filtros-productos button {
+        flex: 1;
+    }
+}
+
+@media (max-width: 550px) {
+    .filtros-productos {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filtros-productos input,
+    .filtros-productos select,
+    .filtros-productos button {
+        width: 100%;
+        flex: none;
     }
 }
